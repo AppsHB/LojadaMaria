@@ -1,2 +1,0 @@
-# LojadaMaria
-Loja da Maria
